@@ -3,7 +3,7 @@ This repo documents the motivations behind how I write and lead others to write 
 
 Code isn't considered correct unless the evidence of correctness is independently derivable and verifiable. This is just a fancy way of saying that a) one must check, and b) "it works on my machine" does not count ;)--comprehensive testing allows the assertion of correctness to be independently verifiable.
 
-Code isn't considered maintainable unless it's possible to fix bugs and add features at a velocity independent__ of the size of the codebase and at near-optimal speed. This requires a whole host of practices, best described by SOLID, Hexagonal Architecture, TDD/BDD and DDD. This is still a work in progress and perhaps always will be.
+Code isn't considered maintainable unless it's possible to fix bugs and add features at a velocity *independent* of the size of the codebase and at near-optimal speed. This requires a whole host of practices, best described by SOLID, Hexagonal Architecture, TDD/BDD and DDD. This is still a work in progress and perhaps always will be.
 
 AI Disclaimer:
 * None of the words of the manifesto or this README.md were written by AI.
